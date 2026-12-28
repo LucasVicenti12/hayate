@@ -23,6 +23,7 @@ type HTMXAttr struct {
 	Disabled  string
 	Confirm   string
 	PushURL   string
+	Ext       string
 }
 
 func (h *HTMXAttr) Build() string {
@@ -62,6 +63,7 @@ func (h *HTMXAttr) Build() string {
 	write("hx-confirm", h.Confirm)
 
 	write("hx-push-url", h.PushURL)
+	write("hx-ext", h.Ext)
 
 	return b.String()
 }
