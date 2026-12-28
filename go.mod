@@ -1,3 +1,3 @@
-module hayate
+module github.com/LucasVicenti12/hayate
 
-go 1.25
+go 1.25.1
