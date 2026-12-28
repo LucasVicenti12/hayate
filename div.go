@@ -15,7 +15,7 @@ func (d *Div) Build() (string, error) {
 }
 
 func (d *Div) Render(w io.Writer) error {
-	return RenderElement(w, "button", []AttributeBuilder{
+	return RenderElement(w, "div", []AttributeBuilder{
 		&d.Attributes,
 		&d.Events,
 	}, d.Children, false)
